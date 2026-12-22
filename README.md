@@ -1,5 +1,9 @@
 # CLIMB–CLIFF transferability and statistical power in bladder cancer PDOs
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25525132.svg)](https://doi.org/10.5281/zenodo.25525132)
+
+Archived release v1.0.0: https://doi.org/10.5281/zenodo.25525132
+
 Code and derived tables for the manuscript *"Cell-type-resolved drug sensitivity inferred from bulk
 transcriptomes of bladder cancer patient-derived organoids: a transferability and statistical-power
 assessment"*.
